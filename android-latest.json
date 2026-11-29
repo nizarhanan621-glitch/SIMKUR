@@ -1,7 +1,7 @@
 {
-    "apk_name":  "",
-    "apk_url":  "",
-    "pub_date":  "2026-11-29T01:00:00Z",
-    "version":  "0.1.5",
-    "notes":  "SIMKUR Android - versi pengujian updater."
+    "apk_name":  "app-universal-release.apk",
+    "apk_url":  "https://github.com/nizarhanan621-glitch/SIMKUR/releases/download/v0.1.7/app-universal-release.apk",
+    "pub_date":  "2026-11-29T10:12:05Z",
+    "version":  "0.1.7",
+    "notes":  "SIMKUR Android v0.1.7 - penyempurnaan mekanisme pemeriksaan dan pemasangan pembaruan aplikasi."
 }
